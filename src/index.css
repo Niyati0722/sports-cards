@@ -1,0 +1,37 @@
+/* index.css */
+
+.sports-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.sport-card {
+  background-color: #f0f0f0;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.sport-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.sport-icon {
+  margin-bottom: 10px;
+}
+
+.sport-icon img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.sport-name {
+  font-weight: bold;
+  font-size: 16px;
+}
